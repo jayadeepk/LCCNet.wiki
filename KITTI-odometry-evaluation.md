@@ -9,6 +9,7 @@ LCCNet ([7473067](https://github.com/jayadeepk/LCCNet/tree/7473067f49f085e9a72ea
 | 4         | 1.5184                      | 0.3125                  | 0.8859                        | 0.1992                    | 1.9753                      | 0.9960                  |
 | 5         | 1.3158                      | 0.2015                  | 0.6122                        | 0.1159                    | 2.0315                      | 0.9914                  |
 
+Took 12 minutes to run on Nvidia RTX 2060.
 
 <details><summary>Logs</summary>
 
