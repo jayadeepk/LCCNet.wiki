@@ -2,6 +2,12 @@ Model pre-trained on KITTI odometry was evaluated on KITTI-CARLA dataset convert
 
 ### 08.08.2023
 
+Code:
+- [Convert KITTI CARLA to KITTI odometry format](https://github.com/jayadeepk/kitti_carla_simulator/blob/266587ac3ace3b97f44c2f26f9e4bd83cd86ce42/KITTI_odometry.py)
+- [Evaluate LCCNet](https://github.com/jayadeepk/LCCNet/blob/17e69dfc45b4fc916bb5bc65941e0f3f1a7e49fe/evaluate_calib.py)
+
+Prediction errors:
+
 | Iteration | Mean Translation Error (cm) | Mean Rotation Error (°) | Median Translation Error (cm) | Median Rotation Error (°) | Std. Translation Error (cm) | Std. Rotation Error (°) |
 |-----------|-----------------------------|------------------------|------------------------------|-------------------------|---------------------------|------------------------|
 | 0         | 144.8048                    | 18.9558                | 149.2977                     | 19.4363                 | 41.7349                   | 5.5941               |
@@ -11,7 +17,7 @@ Model pre-trained on KITTI odometry was evaluated on KITTI-CARLA dataset convert
 | 4         | 88.9915                     | 8.8693                 | 85.0354                      | 4.5777                  | 20.4002                   | 8.8486               |
 | 5         | 86.5924                     | 8.9997                 | 83.8602                      | 4.5892                  | 21.3216                   | 8.7617               |
 
-The errors in prediction are very large in comparison to KITTI odometry evaluation results.
+The errors in prediction are very large in comparison to [KITTI odometry evaluation results](https://github.com/jayadeepk/LCCNet/wiki/KITTI-odometry-evaluation).
 
 Input:
 ![0000](https://github.com/jayadeepk/LCCNet/assets/5885220/fc97ccbf-fcd5-4953-8694-8de27202874b)
