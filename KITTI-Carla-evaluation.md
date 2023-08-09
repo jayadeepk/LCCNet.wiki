@@ -136,7 +136,13 @@ Iteration 5: 	Mean Rotation Yaw Error:  3.0535 °     Median Rotation Yaw Error:
 ```
 </details>
 
-<details><summary>Older evaluations</summary>
+<br>
+
+___
+
+<br>
+
+## Older evaluations
 
 ### 04.08.2023
 
