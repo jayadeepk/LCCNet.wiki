@@ -1,5 +1,9 @@
 
-[Training](https://github.com/jayadeepk/LCCNet/commit/6c534f21a1707e25c282195369efe62a480f3d7b#diff-5fd34992684785ec25b8b94dcde8c3771fe7ff14279c913b25a59e1016086eb8) took 37 minutes for first epoch with a batch size of 60. So for 120 epochs it should take 3 days. Batch size of 120 was not used as it requires more than 12 GB VRAM.
+[Training](https://github.com/jayadeepk/LCCNet/commit/6c534f21a1707e25c282195369efe62a480f3d7b#diff-5fd34992684785ec25b8b94dcde8c3771fe7ff14279c913b25a59e1016086eb8) took 37 minutes for first epoch with a batch size of 60. So for 120 epochs of the first iteration it should take 3 days. For the next four iterations the paper runs LCCNet for 50 epochs each. So it is 320 epochs in total for the five iterations which should take 8 days.
+
+Batch size of 120 was not used as it requires more than 12 GB VRAM.
+
+
 
 <details><summary>Logs</summary>
 
