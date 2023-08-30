@@ -1,4 +1,4 @@
-### Experiment 1 : Train 10 epochs with initial extrinsics range of 50 cm and 5 degrees.
+### Experiment 1 : Train 13 epochs with initial extrinsics range of 50 cm and 5 degrees.
 
 [Training](https://github.com/jayadeepk/LCCNet/commit/1eaa75d82f60a29a5bb3cdd6e399478d0db862dd) took 8 hours for 13 epochs. Least validation loss is after 13th epoch. Total translation error: 6.458 cm. Total rotation error: 1.148 degrees.
 
