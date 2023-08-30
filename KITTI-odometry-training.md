@@ -2,6 +2,15 @@
 
 [Training](https://github.com/jayadeepk/LCCNet/commit/c795e42e5bc8b7f80e4222196f4890170b3d6ee9) took 7 hours 26 minutes for 10 epochs. Least validation loss is after 8th epoch. Total translation error: 7.832 cm. Total rotation error: 0.678 degrees.
 
+Training loss per iteration (651 iterations per epoch):
+
+![Screenshot from 2023-08-30 11-42-43](https://github.com/jayadeepk/LCCNet/assets/5885220/32b1bdb5-2454-4c3e-b577-b75d4e2e1077)
+
+Validation loss per iteration (76 iterations per epoch):
+
+![Screenshot from 2023-08-30 11-46-20](https://github.com/jayadeepk/LCCNet/assets/5885220/cb4121c0-60dd-4366-8a14-c01fc6329b28)
+
+
 <details><summary>Logs</summary>
 
 ```python
