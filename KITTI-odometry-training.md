@@ -10,6 +10,9 @@ Validation loss per iteration (76 iterations per epoch):
 
 ![Screenshot from 2023-08-30 11-46-20](https://github.com/jayadeepk/LCCNet/assets/5885220/cb4121c0-60dd-4366-8a14-c01fc6329b28)
 
+Validation example:
+
+![Screenshot from 2023-08-30 11-52-05](https://github.com/jayadeepk/LCCNet/assets/5885220/9532c333-adcb-4958-adc3-68228ea01211)
 
 <details><summary>Logs</summary>
 
